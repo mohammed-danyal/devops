@@ -7,29 +7,10 @@
 # ==============================================
 
 # ASCII Art Banner
-echo "                                                                               
-  ____  _       _     _           _    _           _       _     _   
- |  _ \(_)     | |   | |         | |  | |         | |     | |   | |  
- | |_) |_  __ _| |__ | |__   ___ | | _| | ___  ___| |_ ___| |__ | |_ 
- |  _ <| |/ _\` | '_ \| '_ \ / _ \| |/ / |/ _ \/ __| __/ __| '_ \| __|
- | |_) | | (_| | | | | | | | (_) |   <| |  __/\__ \ || (__| | | | |_ 
- |____/|_|\__, |_| |_|_| |_|\___/|_|\_\_|\___||___/\__\___|_| |_|\__|
-           __/ |                                                     
-          |___/                                                      
-"
 
-echo "=================================================================="
-echo "           WELCOME TO DR. ABHISHEK CLOUD TUTORIALS!"
-echo "=================================================================="
-echo " YouTube Channel: https://www.youtube.com/@drabhishek.5460/videos"
-echo "=================================================================="
-echo "    SUBSCRIBE for more Kubernetes and Cloud Computing tutorials!"
-echo "=================================================================="
-echo ""
-sleep 3
 
 echo "Starting Google Kubernetes Engine lab setup..."
-echo "This lab is amazing hai na guys"
+
 echo ""
 
 # Display progress function
