@@ -27,9 +27,7 @@ spinner() {
 
 # Function to print section header
 print_header() {
-    echo -e "\n${MAGENTA}╔══════════════════════════════════════════════════════════════╗${NC}"
-    echo -e "${MAGENTA}║${NC} ${CYAN}$1${NC} ${MAGENTA}║${NC}"
-    echo -e "${MAGENTA}╚══════════════════════════════════════════════════════════════╝${NC}"
+    echo " "
 }
 
 # Function to print success message
@@ -53,24 +51,12 @@ print_warning() {
 }
 
 # Welcome message with animation
-echo -e "${CYAN}"
-cat << "EOF"
-  _    _ _   _ _ _ _          _   _           _     
- | |  | | | | | | | |        | | | |         | |    
- | |  | | | | | | | | ___  __| | | |__   __ _| |__  
- | |  | | | | | | | |/ _ \/ _` | | '_ \ / _` | '_ \ 
- | |__| | |_| | | | |  __/ (_| | | | | | (_| | | | |
-  \____/ \___/|_|_|_|\___|\__,_| |_| |_|\__,_|_| |_|
-EOF
-echo -e "${NC}"
+
+
 
 # Dr. Abhishek YouTube promotion with spinner
-echo -e "${YELLOW}📺 Welcome to Kubernetes Lab!${NC}"
-echo -e "${MAGENTA}🌟 Don't forget to subscribe to:${NC}"
-echo -e "${CYAN}   Dr. Abhishek YouTube Channel:${NC} ${WHITE}https://www.youtube.com/@drabhishek.5460/videos${NC}"
-echo -ne "${GREEN}   Subscribing in progress:${NC} "
-(sleep 3) & spinner $!
-echo -e "${GREEN}✅ Subscribed! Thank you for your support!${NC}"
+echo -e "$📺 Welcome to Kubernetes Lab!${NC}"
+
 
 # Fetch zone and region
 print_header "Fetching Google Cloud Configuration"
